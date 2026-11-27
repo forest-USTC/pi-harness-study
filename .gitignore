@@ -1,0 +1,19 @@
+/.runtime/
+/.runs/
+
+# Local draft and its original launcher
+/guide/previous/
+/s01-agent-loop.mjs
+
+# Credentials, local configuration, and generated files
+.env
+.env.*
+!.env.example
+auth.json
+mcp-auth.json
+*.pem
+*.key
+node_modules/
+__pycache__/
+.pytest_cache/
+.DS_Store
